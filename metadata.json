@@ -1,0 +1,5 @@
+{
+  "name": "Cansu's Quiz",
+  "description": "A real-time multiplayer quiz game where a host presents questions and players join via PIN to answer on their own devices.",
+  "requestFramePermissions": []
+}
